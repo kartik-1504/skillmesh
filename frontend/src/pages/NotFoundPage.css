@@ -1,0 +1,40 @@
+.not-found {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+  background: var(--color-bg);
+}
+
+.not-found-card {
+  width: min(420px, 100%);
+  padding: 2.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.not-found-kicker {
+  color: var(--color-primary);
+  font-size: 3rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1;
+}
+
+.not-found-card h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.not-found-card p {
+  margin: 0;
+  color: var(--color-text-secondary);
+}
+
+.not-found-link {
+  margin-top: 0.5rem;
+  text-decoration: none;
+}

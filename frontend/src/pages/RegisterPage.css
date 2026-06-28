@@ -1,0 +1,19 @@
+.register-page {
+  background: var(--color-bg);
+}
+
+.register-page__home {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.register-page__home a {
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-page__home a:hover {
+  color: var(--color-primary);
+}

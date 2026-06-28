@@ -1,0 +1,129 @@
+.composer {
+  padding: 1rem;
+}
+
+.composer__form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.composer__top {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.composer__input {
+  flex: 1;
+  border: none;
+  resize: none;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 0.5rem 0;
+  background: transparent;
+  color: var(--color-text);
+  min-height: 72px;
+}
+
+.composer__input:focus {
+  outline: none;
+}
+
+.composer__input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.composer__image-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+}
+
+.composer__image-icon {
+  font-size: 1.1rem;
+}
+
+.composer__url {
+  flex: 1;
+  border: none;
+  background: transparent;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+.composer__url:focus {
+  outline: none;
+}
+
+.composer__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.composer__tool {
+  border: none;
+  background: none;
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.35rem 0;
+}
+
+.composer__tool:hover {
+  text-decoration: underline;
+}
+
+.composer .btn--primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.composer__tools {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.composer__preview {
+  position: relative;
+  margin: 0 0 0 3.25rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+}
+
+.composer__preview img {
+  width: 100%;
+  max-height: 280px;
+  object-fit: cover;
+  display: block;
+}
+
+.composer__remove-media {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  border: none;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  padding: 0.35rem 0.65rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.composer__error {
+  margin: 0 0 0 3.25rem;
+  color: var(--color-danger);
+  font-size: 0.85rem;
+}

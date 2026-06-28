@@ -1,0 +1,222 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  height: var(--nav-height);
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.navbar__inner {
+  height: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--page-padding);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.navbar__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: var(--color-text);
+  flex-shrink: 0;
+}
+
+.navbar__logo {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #0a66c2, #6366f1);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.navbar__title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #0a66c2;
+}
+
+.navbar__search-wrap {
+  flex: 1;
+  max-width: 420px;
+  position: relative;
+  min-width: 0;
+}
+
+.navbar__search-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+
+.navbar__search {
+  width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  padding: 0.55rem 1rem 0.55rem 2.25rem;
+  font: inherit;
+  font-size: 0.9rem;
+  background: var(--color-bg);
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.navbar__search:focus {
+  outline: none;
+  border-color: #0a66c2;
+  box-shadow: 0 0 0 3px rgba(10, 102, 194, 0.12);
+  background: var(--color-surface);
+}
+
+.navbar__search-results {
+  position: absolute;
+  top: calc(100% + 0.35rem);
+  left: 0;
+  right: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0.35rem;
+  z-index: 250;
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.navbar__search-results li button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  border: none;
+  background: none;
+  padding: 0.55rem 0.5rem;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  text-align: left;
+}
+
+.navbar__search-results li button:hover {
+  background: var(--color-bg);
+}
+
+.navbar__search-results strong {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.navbar__search-results small {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+}
+
+.navbar__theme-btn {
+  border: 1px solid var(--color-border);
+  background: var(--color-bg);
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  font-size: 1rem;
+  display: grid;
+  place-items: center;
+  transition: background 0.15s, border-color 0.15s, transform 0.15s;
+}
+
+.navbar__theme-btn:hover {
+  border-color: var(--color-border-strong);
+  background: var(--color-surface);
+}
+
+.navbar__theme-btn:active {
+  transform: scale(0.98);
+}
+
+.navbar__notif-wrap {
+  position: relative;
+}
+
+.navbar__notif-btn {
+  position: relative;
+  border: none;
+  background: var(--color-bg);
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.navbar__notif-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 1.1rem;
+  height: 1.1rem;
+  padding: 0 0.25rem;
+  border-radius: var(--radius-full);
+  background: #ef4444;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.navbar__user {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  text-decoration: none;
+  color: var(--color-text);
+  padding: 0.2rem 0.45rem 0.2rem 0.2rem;
+  border-radius: var(--radius-full);
+}
+
+.navbar__user:hover {
+  background: var(--color-bg);
+}
+
+.navbar__user-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  max-width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .navbar__user-name {
+    display: none;
+  }
+
+  .navbar__search-wrap {
+    max-width: 180px;
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar__search-wrap {
+    display: none;
+  }
+}
